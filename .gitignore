@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.db
+*.db-*
+*.db.lock
+data/
+backups/
+.env
+.env.*
+oauth_config.json
+.netlify/
+node_modules/
+.venv/
